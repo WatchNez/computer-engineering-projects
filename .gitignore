@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.cf
+*.o
+*.ghw
+*.vcd
+tb_offset_clamp
+.DS_Store
