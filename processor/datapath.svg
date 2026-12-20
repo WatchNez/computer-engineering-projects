@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="548" viewBox="0 0 1120 548" role="img" aria-labelledby="title desc">
+  <title id="title">A simplified view of the single-cycle MIPS datapath</title>
+  <desc id="desc">Next address selection feeds the program counter. The instruction selects registers for the ALU. The ALU can calculate an address for data memory. The register file receives the ALU result, a loaded word or the return address.</desc>
+  <rect width="1120" height="548" rx="16" fill="#f2f7fa"/>
+  <g font-family="Helvetica" fill="#102f46">
+    <text x="36" y="48" font-size="28" font-weight="bold">How the blocks connect</text>
+    <text x="1084" y="46" font-size="17" text-anchor="end" font-weight="bold" fill="#37647b">SINGLE-CYCLE DATAPATH</text>
+    <g stroke="#157268" fill="#e0f4ee" stroke-width="1.8">
+      <rect x="202" y="82" width="882" height="102" rx="10"/>
+      <path d="M428 100V166 M757 100V166" stroke="#8abbaf"/>
+      <rect x="602" y="386" width="482" height="120" rx="10"/>
+    </g>
+    <g font-size="17" fill="#12605a" font-weight="bold">
+      <text x="315" y="119" text-anchor="middle">SEQUENTIAL</text>
+      <text x="592" y="119" text-anchor="middle">BRANCH</text>
+      <text x="921" y="119" text-anchor="middle">JUMP</text>
+      <text x="842" y="424" text-anchor="middle">WRITE-BACK SELECTOR</text>
+    </g>
+    <g font-size="21">
+      <text x="315" y="153" text-anchor="middle">PC + 4</text>
+      <text x="592" y="153" text-anchor="middle">PC + 4 + branch offset</text>
+      <text x="921" y="153" text-anchor="middle">Target address or register</text>
+      <text x="842" y="459" text-anchor="middle">ALU result, loaded word or PC + 4</text>
+      <text x="842" y="486" text-anchor="middle" font-size="17" fill="#305a62">Destination register selected separately</text>
+    </g>
+    <g fill="#17384f">
+      <rect x="36" y="239" width="129" height="93" rx="10"/>
+      <rect x="207" y="239" width="184" height="93" rx="10"/>
+      <rect x="433" y="239" width="173" height="93" rx="10"/>
+      <rect x="680" y="239" width="167" height="93" rx="10"/>
+      <rect x="901" y="239" width="183" height="93" rx="10"/>
+    </g>
+    <g fill="#ffffff" font-size="20" font-weight="bold">
+      <text x="100" y="277" text-anchor="middle">PC</text>
+      <text x="299" y="277" text-anchor="middle">Instruction</text>
+      <text x="519" y="277" text-anchor="middle">Register file</text>
+      <text x="763" y="277" text-anchor="middle">ALU</text>
+      <text x="992" y="277" text-anchor="middle">Data memory</text>
+    </g>
+    <g fill="#cce2ef" font-size="17">
+      <text x="100" y="307" text-anchor="middle">32 bits</text>
+      <text x="299" y="307" text-anchor="middle">256-byte ROM</text>
+      <text x="519" y="307" text-anchor="middle">32 × 32 bits</text>
+      <text x="763" y="307" text-anchor="middle">Result + flags</text>
+      <text x="992" y="307" text-anchor="middle">64 words</text>
+    </g>
+    <g fill="none" stroke="#28709d" stroke-width="3.5">
+      <path d="M165 285H200 M391 285H426 M606 285H673 M847 285H894"/>
+    </g>
+    <path fill="#28709d" d="M204 285l-12 -7v14z M430 285l-12 -7v14z M677 285l-12 -7v14z M898 285l-12 -7v14z"/>
+    <g stroke="#147268" stroke-width="3.5" fill="none">
+      <path d="M202 133H100V231 M763 332V378 M992 332V378 M602 444H519V340"/>
+    </g>
+    <path fill="#147268" d="M100 236l-7 -12h14z M763 383l-7 -12h14z M992 383l-7 -12h14z M519 335l-7 12h14z"/>
+    <text x="39" y="116" font-size="18" fill="#12605a" font-weight="bold">Next PC</text>
+    <text x="500" y="401" font-size="18" fill="#12605a" text-anchor="end" font-weight="bold">Write data</text>
+    <g font-size="17" fill="#425e70">
+      <text x="37" y="461">The ALU can use an immediate value.</text>
+      <text x="37" y="487">Stores take data from the second read port.</text>
+      <text x="37" y="513">Control wires and some inputs are omitted.</text>
+    </g>
+  </g>
+</svg>

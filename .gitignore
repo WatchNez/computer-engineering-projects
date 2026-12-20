@@ -6,3 +6,5 @@ __pycache__/
 *.vcd
 tb_offset_clamp
 .DS_Store
+tb_jump_logic
+reference_test
